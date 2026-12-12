@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. What makes a wireless link different?",
+    "file": "chapters/01-wireless-link-design.md",
+    "part": "Channel and diversity"
+  },
+  {
+    "title": "2. From physical paths to sampled channels",
+    "file": "chapters/02-paths-to-sampled-channels.md",
+    "part": "Channel and diversity"
+  },
+  {
+    "title": "3. Detecting one link when its gain fluctuates",
+    "file": "chapters/03-detection-and-diversity.md",
+    "part": "Channel and diversity"
+  },
+  {
+    "title": "4. Sharing a cellular network",
+    "file": "chapters/04-sharing-a-cellular-network.md",
+    "part": "Sharing and capacity"
+  },
+  {
+    "title": "5. What rate can the wireless channel support?",
+    "file": "chapters/05-wireless-capacity.md",
+    "part": "Sharing and capacity"
+  },
+  {
+    "title": "6. Capacity when many users share a channel",
+    "file": "chapters/06-sharing-a-fading-channel.md",
+    "part": "Sharing and capacity"
+  },
+  {
+    "title": "7. How an antenna channel acquires independent spatial modes",
+    "file": "chapters/07-spatial-modes-and-propagation.md",
+    "part": "Multiple antennas"
+  },
+  {
+    "title": "8. Turning spatial modes into usable link rates",
+    "file": "chapters/08-multiplexing-receiver-architectures.md",
+    "part": "Multiple antennas"
+  },
+  {
+    "title": "9. MIMO III: reliability, rate growth, and robust codes",
+    "file": "chapters/09-diversity-multiplexing-and-universal-codes.md",
+    "part": "Multiple antennas"
+  },
+  {
+    "title": "10. MIMO IV: several users share antenna dimensions",
+    "file": "chapters/10-multiuser-mimo.md",
+    "part": "Multiple antennas"
+  },
+  {
+    "title": "Appendix A. Decisions and estimates under Gaussian noise",
+    "file": "chapters/appendix-a-gaussian-inference.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix B. Information limits from channel models",
+    "file": "chapters/appendix-b-information-theory.md",
+    "part": "Appendices"
+  }
+]

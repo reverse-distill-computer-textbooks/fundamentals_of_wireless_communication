@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-labelledby="title desc">
+<title id="title">Water filling with three unequal noise floors</title>
+<desc id="desc">The shared level is 3, above floors 1 and 2 but below floor 8. The three powers are 2, 1, and 0.</desc>
+<rect width="720" height="290" rx="20" fill="#eef6ff"/>
+<g font-family="system-ui,sans-serif" fill="#103b59">
+<text x="27" y="35" font-size="19" font-weight="700">Power budget 3 · normalized noise floors 1, 2, 8</text>
+<path d="M52 232H680" stroke="#103b59" stroke-width="2"/>
+<g fill="#cbd9e6" stroke="#38708c"><rect x="106" y="212" width="120" height="20"/><rect x="300" y="192" width="120" height="40"/><rect x="494" y="72" width="120" height="160"/></g>
+<g fill="#53b6dc"><rect x="106" y="172" width="120" height="40"/><rect x="300" y="172" width="120" height="20"/></g>
+<path d="M77 172H450" stroke="#0e5378" stroke-width="2" stroke-dasharray="5 4"/>
+<g text-anchor="middle" font-size="18"><text x="166" y="259">Tone 1 · p=2</text><text x="360" y="259">Tone 2 · p=1</text><text x="554" y="259">Tone 3 · p=0</text></g>
+<text x="80" y="161" font-size="15">Shared level = 3</text>
+</g></svg>
